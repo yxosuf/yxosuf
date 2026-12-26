@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Mohamed Yoosuf — Web Builder and Digital Operator, Sri Lanka">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="0.55" stop-color="#1B2A4A"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C9A227" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#C9A227"/>
+      <stop offset="1" stop-color="#C9A227" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#F5EFE0" opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#dots)"/>
+  <circle cx="48" cy="44" r="7" fill="#C9A227" opacity="0.9"/>
+  <circle cx="76" cy="44" r="7" fill="#F5EFE0" opacity="0.35"/>
+  <circle cx="104" cy="44" r="7" fill="#F5EFE0" opacity="0.18"/>
+  <text x="132" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#F5EFE0" opacity="0.55">yxosuf@github: ~ $ whoami</text>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
+    <text x="600" y="152" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="1" fill="#F5EFE0">Mohamed Yoosuf</text>
+    <rect x="350" y="176" width="500" height="2" fill="url(#gold)"/>
+    <text x="600" y="216" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" letter-spacing="3" fill="#C9A227">WEB BUILDER &amp; DIGITAL OPERATOR</text>
+    <text x="600" y="250" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#F5EFE0" opacity="0.65">Sri Lanka · real data · honest labels · no fake flex</text>
+  </g>
+  <g opacity="0.5">
+    <path d="M-100 292 C 100 262, 260 318, 460 292 C 660 266, 820 318, 1020 292 C 1140 276, 1240 300, 1320 292 L1320 320 L-100 320 Z" fill="#1B2A4A">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -60 0; 0 0" dur="9s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <path d="M-100 306 C 120 282, 300 326, 520 306 C 740 286, 920 326, 1140 306 C 1220 298, 1280 310, 1320 306 L1320 320 L-100 320 Z" fill="#C9A227" opacity="0.55">
+    <animateTransform attributeName="transform" type="translate" values="0 0; 50 0; 0 0" dur="7s" repeatCount="indefinite"/>
+  </path>
+</svg>
