@@ -1,7 +1,7 @@
 <!-- Mohamed Yoosuf — GitHub profile README -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:1B2A4A,100:C9A227&height=240&section=header&text=Mohamed%20Yoosuf&fontSize=52&fontColor=F5EFE0&animation=fadeIn&fontAlignY=38&desc=Web%20Builder%20%26%20Digital%20Operator%20—%20Sri%20Lanka&descSize=18&descAlignY=58" alt="Mohamed Yoosuf — Web Builder and Digital Operator, Sri Lanka" width="100%" />
+<img src="assets/banner.svg" alt="Mohamed Yoosuf — Web Builder and Digital Operator, Sri Lanka" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=C9A227&center=true&vCenter=true&width=720&height=45&lines=Building+websites+with+real+data;Directing+AI+agents+at+scale;SaaS+products+%7C+Bug+bounty+%7C+Motion+video" alt="Building websites with real data. Directing AI agents at scale. SaaS products, bug bounty, motion video." />
 
@@ -95,6 +95,6 @@ Wholesale phone repair → Web3 research & campaigns → Pinterest audience buil
 
 **Real work. Honest labels. No generic templates.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9A227,45:1B2A4A,100:0D1117&height=120&section=footer" alt="" width="100%" />
+<img src="assets/footer.svg" alt="" width="100%" />
 
 </div>
